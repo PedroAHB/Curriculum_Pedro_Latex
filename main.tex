@@ -11,17 +11,17 @@
 % Useful packages
 \usepackage[utf8]{inputenc} % For correct accented characters
 \usepackage[T1]{fontenc} % For font encoding
+\usepackage{lmodern} % Latin Modern font, scalable and available at any size
 \usepackage[english]{babel} % For English hyphenation and dates
-\usepackage[scale=0.8]{geometry} % To adjust margins and scale
+\usepackage[scale=0.82]{geometry} % To adjust margins and scale
 \usepackage{ragged2e} % To justify the text
-\usepackage{datenumber,fp} % Useful packages for date/age calculations
 
-\usepackage[pdftex,
-	colorlinks=true,
-	urlcolor=cyan,
-	linkcolor=blue,
-	filecolor=blue,
-	citecolor=blue]{hyperref}
+\PassOptionsToPackage{colorlinks=true,urlcolor=cyan}{hyperref} % moderncv already loads hyperref; this only sets the link colors
+
+% Keeps a section title from being left alone at the bottom of a page (minimal version of the needspace package)
+\makeatletter
+\newcommand{\needspace}[1]{\par\penalty-100\begingroup\dimen@=#1\relax\dimen@ii=\pagegoal\advance\dimen@ii-\pagetotal\ifdim\dimen@>\dimen@ii\ifdim\dimen@ii>\z@\vfil\fi\break\fi\endgroup}
+\makeatother
 
 \AtBeginDocument{\setlength{\maketitlenamewidth}{9cm}}
 \AtBeginDocument{\recomputelengths}
@@ -45,10 +45,12 @@
 
 \justify Information Systems student at UFVJM with internship experience in information security, working on identity and access management, cloud security and phishing awareness. My studies and interests focus on blue team work, including monitoring, detection and incident response; ethical hacking and vulnerability assessment; and cloud security. I apply DevSecOps practices in my own projects and aim to help protect corporate environments by combining defensive and offensive perspectives.
 
+\needspace{4\baselineskip}
 \section{Education}
 \cventry{June 2021 -- Expected July 2027}{Bachelor of Information Systems}{}{Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM)}{}{}
 
 
+\needspace{4\baselineskip}
 \section{Professional Experience}
 
 \cventry{2026}{Information Security Analyst}{Cognitivo.ai}{Internship, Remote}{}{
@@ -65,11 +67,13 @@ Worked on website optimization using HTML and WordPress, with strong knowledge o
 }
 
 \cventry{2021 -- 2026}{Freelancer}{Computer and Laptop Assembly and Maintenance}{Diamantina, MG}{}{
-Perform hardware maintenance and repair, computer assembly, and diagnostics and cleaning of laptops and desktops, and apply solutions for temperature control and performance. Experienced in installing and configuring operating systems and a wide range of software, with broad expertise in formatting, optimizing and recovering machines.
+Performed hardware maintenance and repair, computer assembly, and diagnostics and cleaning of laptops and desktops, and applied solutions for temperature control and performance. Experienced in installing and configuring operating systems and a wide range of software, with broad expertise in formatting, optimizing and recovering machines.
 }
 
+% the skills table cannot break across pages
+\needspace{8\baselineskip}
 \section{Technical Skills}
-\begin{tabular}{@{}ll}
+\begin{tabular}{@{}l@{\hspace{1em}}l}
     \hspace{2.4cm} \textbf{Programming:} & Python, Java, C++, JavaScript, C\#, SQL \\
     \hspace{2.4cm} \textbf{Operating Systems:}     & Linux, Windows \\
     \hspace{2.4cm} \textbf{Web Development:}       & HTML, CSS, WordPress \\
@@ -79,18 +83,20 @@ Perform hardware maintenance and repair, computer assembly, and diagnostics and 
 
 \end{tabular}
 
+\needspace{4\baselineskip}
 \section{Courses and Certifications}
 
 \cventry{2026}{Security Engineer and DevSecOps Learning Paths}{TryHackMe}{90h45min}{}{Secure architecture, hardening, threat modeling and incident response; pipeline security, Infrastructure as Code (IaC) and containers.}
 
 \cventry{2026}{Ethical Hacker}{Cisco Networking Academy}{70h, \href{https://www.credly.com/badges/dc0e4224-0c9b-482d-85f4-d558a650f6fc/public_url}{credential}}{}{Scoping, information gathering, vulnerability scanning and assessment, network and application exploitation, post-exploitation and mitigation reporting.}
 
-\cventry{2025}{Google Cybersecurity Professional Certificate}{Coursera}{128h, \href{https://www.credly.com/badges/6ebdb725-8821-421a-8a1f-190a0cba201f/public_url}{credential}}{}{Information security, networks, Linux, SQL, threat analysis, risk management, incident response and automation with Python.}
-
 \cventry{2026}{Network Technician Career Path}{Cisco Networking Academy}{\href{https://www.credly.com/badges/513d4db8-0df6-4dbb-895c-1d8bf64dd107/public_url}{credential}}{}{}
 
-\cvitem{2024 -- 2025}{\textbf{Other courses:} Complete Excel from Basic to Advanced (Udemy, 28h30min, 2025); n8n from Basic to Advanced (Udemy, 5h30min, 2025); Entrepreneurship (Sebrae, 16h, 2024).}
+\cventry{2025}{Google Cybersecurity Professional Certificate}{Coursera}{128h, \href{https://www.credly.com/badges/6ebdb725-8821-421a-8a1f-190a0cba201f/public_url}{credential}}{}{Information security, networks, Linux, SQL, threat analysis, risk management, incident response and automation with Python.}
 
+\cvitem{2024 -- 2025}{\textbf{Other courses:} Complete Excel from Basic to Advanced (Udemy, 28h30min, 2025); n8n from Basic to Advanced (Udemy, 5h30min, 2025); Learning to Start a Business (Sebrae, 16h, 2024).}
+
+\needspace{4\baselineskip}
 \section{Projects}
 
 \cventry{2026}{Cybersecurity Guide}{}{\href{https://pedroahb.github.io/guia-ciberseguranca/}{pedroahb.github.io/guia-ciberseguranca}}{}{
@@ -107,15 +113,17 @@ Perform hardware maintenance and repair, computer assembly, and diagnostics and 
     \end{itemize}
 }
 
+\needspace{4\baselineskip}
 \section{Extracurricular Activities and Events}
 
-\cventry{2025}{Blockchain Extension Project}{UFVJM and ICP Brasil}{April -- June}{}{Introductory courses on blockchain focused on practical applications related to ICP Brasil.}
+\cventry{2025}{Blockchain Extension Project}{UFVJM and ICP Brasil}{April -- June}{}{Introductory courses on the Internet Computer blockchain, in partnership with ICP Brasil, focused on practical applications.}
 
 \cventry{2024 -- 2025}{GameDev Guild Academic League}{UFVJM}{}{}{Courses and hands-on game development activities with C\# and Unity.}
 
 \cventry{2024}{Events}{}{}{}{Uai Dev, technology and career event (8h); Mathematics and Statistics Workshop, UFVJM Office of Extension and Culture (10h).}
 
 
+\needspace{4\baselineskip}
 \section{Languages}
 
 \cvitem{Portuguese}{Native}
