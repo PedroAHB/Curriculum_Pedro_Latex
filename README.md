@@ -9,13 +9,13 @@ This repository contains my professional resume, developed in **LaTeX** using Ov
 - Main file: `main.tex`
 - Structure based on **moderncv**
 - Resume sections:
-  - Online profiles
-  - Professional objective
+  - Professional summary
   - Education
   - Professional experience
   - Technical skills
   - Courses and certifications
-  - Extracurricular activities
+  - Projects
+  - Extracurricular activities and events
   - Languages
 
 ## File structure

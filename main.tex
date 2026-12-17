@@ -1,6 +1,5 @@
 %%%%%%
 % Pedro Augusto Hackner Bittencourt - Curriculum Vitae
-% Edited using moderncv (classic theme for the header)
 %%%%%%
 
 \documentclass[11pt,a4paper]{moderncv} % Document class: moderncv, 11pt font, A4 paper
@@ -30,29 +29,21 @@
 % Personal Information
 \firstname{Pedro Augusto}
 \familyname{Hackner Bittencourt}
-\address{Diamantina - MG, Brazil}
 \mobile{\href{https://api.whatsapp.com/send?phone=5538992221806} {+55 (38) 9 9222-1806}}
 \email{pedroaugusto626@gmail.com}
+\social[github]{PedroAHB}
+\social[linkedin]{pedrohackner}
 
 % --------------------------------------
 % RESUME CONTENT
 % --------------------------------------
 
 \begin{document}
-\maketitle % Generates the resume header with personal information on the right
+\maketitle
 
+\section{Professional Summary}
 
-\section{Online Profiles}
-\begin{tabular}{@{}lll}
-    \textbf{GitHub:} & \hspace{0.75cm}\href{https://github.com/PedroAHB}{PedroAHB} & \\
-    \textbf{LinkedIn:} & \hspace{0.75cm}\href{https://www.linkedin.com/in/pedrohackner/}{pedrohackner} & \\
-\end{tabular}
-
-
-\section{Objective}
-
-\justify Information Systems student with experience in systems development, process automation, and technical support. Seeking a position in cybersecurity and IT infrastructure, applying my knowledge in data protection, networks, and cloud computing to contribute to the company's security and efficiency.
-
+\justify Information Systems student at UFVJM with internship experience in information security, working on identity and access management, cloud security and phishing awareness. My studies and interests focus on blue team work, including monitoring, detection and incident response; ethical hacking and vulnerability assessment; and cloud security. I apply DevSecOps practices in my own projects and aim to help protect corporate environments by combining defensive and offensive perspectives.
 
 \section{Education}
 \cventry{June 2021 -- Expected July 2027}{Bachelor of Information Systems}{}{Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM)}{}{}
@@ -60,18 +51,26 @@
 
 \section{Professional Experience}
 
+\cventry{2026}{Information Security Analyst}{Cognitivo.ai}{Internship, Remote}{}{
+    \begin{itemize}
+        \item Manage the identity and access lifecycle on corporate platforms, applying the principle of least privilege.
+        \item Configure and administer AWS resources and audit authentication controls, ensuring MFA compliance and credential rotation.
+        \item Plan and run security awareness and phishing simulation campaigns with Gophish on AWS, from infrastructure and landing pages to vulnerability reports.
+        \item Review security automations such as Dependabot, support security governance on assigned projects and maintain the team's technical documentation.
+    \end{itemize}
+}
+
 \cventry{2023/1 -- 2023/2}{Contingency Manager}{FEG}{Remote - Diamantina, MG}{}{
-Worked with website optimization using HTML and WordPress, mastering plugins, traditional, and cloud hosting. Followed the complete sales cycle and automated tasks to improve process efficiency. Also performed data and service analysis for cost control and information organization.
+Worked on website optimization using HTML and WordPress, with strong knowledge of plugins and traditional and cloud hosting. Followed the complete sales cycle and automated tasks to improve process efficiency.
 }
 
-\cventry{2021 -- Present}{Freelancer}{Computer and Laptop Assembly and Maintenance}{Diamantina, MG}{}{
-Perform hardware maintenance and repair, computer assembly, diagnostics, and cleaning of laptops and desktops, in addition to applying solutions for temperature control and performance. Experienced in installing and configuring various operating systems and software, with broad knowledge in formatting, optimizing, and recovering machines.
+\cventry{2021 -- 2026}{Freelancer}{Computer and Laptop Assembly and Maintenance}{Diamantina, MG}{}{
+Perform hardware maintenance and repair, computer assembly, and diagnostics and cleaning of laptops and desktops, and apply solutions for temperature control and performance. Experienced in installing and configuring operating systems and a wide range of software, with broad expertise in formatting, optimizing and recovering machines.
 }
-
 
 \section{Technical Skills}
-\begin{tabular}{@{}ll} % Two columns, left-aligned
-    \hspace{2.4cm} \textbf{Programming Languages:} & Python, Java, C++ \\
+\begin{tabular}{@{}ll}
+    \hspace{2.4cm} \textbf{Programming:} & Python, Java, C++, JavaScript, C\#, SQL \\
     \hspace{2.4cm} \textbf{Operating Systems:}     & Linux, Windows \\
     \hspace{2.4cm} \textbf{Web Development:}       & HTML, CSS, WordPress \\
     \hspace{2.4cm} \textbf{Productivity:}          & Excel, Word, PowerPoint \\
@@ -80,79 +79,47 @@ Perform hardware maintenance and repair, computer assembly, diagnostics, and cle
 
 \end{tabular}
 
-\newpage
-
-
 \section{Courses and Certifications}
 
-\cventry{Coursera}{Google Cybersecurity Professional Certificate}{128h}{2025}{}{
+\cventry{2026}{Security Engineer and DevSecOps Learning Paths}{TryHackMe}{90h45min}{}{Secure architecture, hardening, threat modeling and incident response; pipeline security, Infrastructure as Code (IaC) and containers.}
+
+\cventry{2026}{Ethical Hacker}{Cisco Networking Academy}{70h, \href{https://www.credly.com/badges/dc0e4224-0c9b-482d-85f4-d558a650f6fc/public_url}{credential}}{}{Scoping, information gathering, vulnerability scanning and assessment, network and application exploitation, post-exploitation and mitigation reporting.}
+
+\cventry{2025}{Google Cybersecurity Professional Certificate}{Coursera}{128h, \href{https://www.credly.com/badges/6ebdb725-8821-421a-8a1f-190a0cba201f/public_url}{credential}}{}{Information security, networks, Linux, SQL, threat analysis, risk management, incident response and automation with Python.}
+
+\cventry{2026}{Network Technician Career Path}{Cisco Networking Academy}{\href{https://www.credly.com/badges/513d4db8-0df6-4dbb-895c-1d8bf64dd107/public_url}{credential}}{}{}
+
+\cvitem{2024 -- 2025}{\textbf{Other courses:} Complete Excel from Basic to Advanced (Udemy, 28h30min, 2025); n8n from Basic to Advanced (Udemy, 5h30min, 2025); Entrepreneurship (Sebrae, 16h, 2024).}
+
+\section{Projects}
+
+\cventry{2026}{Cybersecurity Guide}{}{\href{https://pedroahb.github.io/guia-ciberseguranca/}{pedroahb.github.io/guia-ciberseguranca}}{}{
     \begin{itemize}
-        \item Beginner-level cybersecurity training focused on information security fundamentals, networks, Linux, SQL, threat analysis, risk management, incident response, and security task automation using Python.
+        \item Public guide (in Portuguese) to the main cybersecurity tools in Kali Linux, organized into 11 categories, from reconnaissance (OSINT) to malware analysis, with a description, commands and a usage example for each tool.
+        \item Automated publishing with MkDocs and GitHub Actions, with static analysis (CodeQL), secret scanning (gitleaks) and pinned dependencies updated by Dependabot.
     \end{itemize}
 }
 
-\cventry{Cisco (NetAcad)}{Ethical Hacker}{70h}{2026}{}{
+\cventry{2026}{Rental Management System}{}{\href{https://github.com/PedroAHB/sistema-locacao}{\mbox{github.com/PedroAHB/sistema-locacao}}}{}{
     \begin{itemize}
-        \item Offensive security training focused on Ethical Hacking and Pentesting, covering scope definition, information gathering, vulnerability scanning and assessment, network and application exploitation, post-exploitation techniques, mitigation reporting, and Cloud, Mobile, and IoT Security fundamentals.
+        \item Management system for equipment rental companies, built with Python, FastAPI and SQLite, replacing spreadsheets to track customers, contracts, returns and finances.
+        \item Spreadsheet data import, CSV, Excel and PDF export, local network access and a backup routine.
     \end{itemize}
 }
-
-\cventry{TryHackMe}{Security Engineer \& DevSecOps Learning Paths}{90h45min}{May -- July 2026}{}{
-    \begin{itemize}
-        \item \textbf{Security Engineer:} Training covering the core pillars of systems, networks, and software security, focusing on secure architecture, hardening, threat and vulnerability identification, risk management, threat modeling, and incident response from a first responder perspective.
-        \item \textbf{DevSecOps:} Study of development pipeline security, Infrastructure as Code (IaC), and Containerization, encompassing practices for secure infrastructure automation and the strengthening of software deployment workflows.
-    \end{itemize}
-}
-
-\cventry{Sebrae}{Entrepreneurship}{16h}{June 2024}{}{
-    \begin{itemize}
-        \item Studied entrepreneurship fundamentals, business planning, and skills for management and innovation in small projects.
-    \end{itemize}
-}
-
-\cventry{Udemy}{N8N - Basic to Advanced Course}{5h30min}{October 2025}{}{
-    \begin{itemize}
-        \item Studied n8n fundamentals, including its interface, JSON data manipulation, essential nodes usage, integrations with APIs and external tools, along with best practices for automation and self-hosted deployment.
-    \end{itemize}
-}
-
-\cventry{Udemy}{COMPLETE Excel Course from Basic to Advanced}{28h30min}{July 2025}{}{
-    \begin{itemize}
-        \item Developed skills in formulas, automations, charts, dashboards, and data analysis focusing on productivity and professional use.
-    \end{itemize}
-}
-
 
 \section{Extracurricular Activities and Events}
 
-\cventry{April 2025 – June 2025}{Extension Project — UFVJM Blockchain and ICP Brasil}{}{}{}{
-    \begin{itemize}
-        \item Participated in introductory courses on blockchain technologies focusing on practical applications related to ICP Brasil.
-    \end{itemize}
-}
+\cventry{2025}{Blockchain Extension Project}{UFVJM and ICP Brasil}{April -- June}{}{Introductory courses on blockchain focused on practical applications related to ICP Brasil.}
 
-\cventry{June 2024 – July 2025}{Academic League — GameDev Guild}{}{}{}{
-    \begin{itemize}
-        \item Participated in courses and practical activities aimed at digital game development, learning C\# programming and the Unity Engine.
-    \end{itemize}
-}
+\cventry{2024 -- 2025}{GameDev Guild Academic League}{UFVJM}{}{}{Courses and hands-on game development activities with C\# and Unity.}
 
-\cventry{October 2024}{Workshop: Mathematics and Statistics}{Dean of Extension and Culture, UFVJM}{}{}{
-    \begin{itemize}
-        \item Attended a 10-hour event covering probability, data analysis, and logical reasoning.
-    \end{itemize}
-}
-
-\cventry{October 2024}{Uai Dev — Technology Event}{}{}{}{
-    \begin{itemize}
-        \item Participated in an 8-hour event focused on innovation and technological development, featuring panels on tech careers.
-    \end{itemize}
-}
+\cventry{2024}{Events}{}{}{}{Uai Dev, technology and career event (8h); Mathematics and Statistics Workshop, UFVJM Office of Extension and Culture (10h).}
 
 
 \section{Languages}
 
 \cvitem{Portuguese}{Native}
 \cvitem{English}{Advanced — Cambridge FCE B2 (Certified)}
+\cvitem{German}{Basic}
 
 \end{document}
