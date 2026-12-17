@@ -2,7 +2,9 @@
 
 # LaTeX Resume — Pedro Augusto Hackner Bittencourt
 
-This repository contains my professional resume, developed in **LaTeX** using Overleaf and the **moderncv** class (*classic* theme). The project is fully local, organized, and ready to be compiled with distributions such as MiKTeX or TeX Live.
+> Versão em português: [Curriculo_Pedro_LaTeX](https://github.com/PedroAHB/Curriculo_Pedro_LaTeX)
+
+This repository contains my professional resume, written in **LaTeX** with the **moderncv** class (*classic* theme), edited in Overleaf and versioned on GitHub. It is also ready to be compiled locally with distributions such as TeX Live or MiKTeX.
 
 ## Contents
 
@@ -32,7 +34,9 @@ Curriculum_Pedro_Latex/
 Before you start, make sure you have the following tools installed in your environment:
 
 - [Git](https://git-scm.com/) (to clone the repository).
-- A LaTeX distribution, such as [TeX Live](https://tug.org/texlive/) (Linux/Windows), [MiKTeX](https://miktex.org/) (Windows/macOS), or [MacTeX](https://tug.org/mactex/) (macOS).
+- A LaTeX distribution, such as [TeX Live](https://tug.org/texlive/) (Linux/Windows), [MiKTeX](https://miktex.org/) (Windows/macOS/Linux), or [MacTeX](https://tug.org/mactex/) (macOS).
+
+*Full TeX Live and MacTeX installations already include every package used, and MiKTeX downloads them automatically. On minimal installations such as TinyTeX, install any that are missing; the main one is `moderncv` (`tlmgr install moderncv`).*
 
 ## How to clone the repository
 
